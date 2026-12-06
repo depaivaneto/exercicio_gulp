@@ -1,0 +1,22 @@
+{
+  "name": "exercicio-gulp",
+  "version": "1.0.0",
+  "description": "Projeto de automatização com Gulp: compilação SASS, compressão de imagens e minificação JavaScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gulp": "gulp",
+    "build": "gulp build",
+    "sass": "gulp sass",
+    "images": "gulp images",
+    "scripts": "gulp scripts"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.0",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.83.0",
+    "gulp-imagemin": "^9.1.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "gulp-terser": "^2.1.0"
+  }
+}
